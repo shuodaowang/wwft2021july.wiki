@@ -1,5 +1,6 @@
 WWFT月赛 -- 2021年7月AB组
 
+<iframe src="https://challonge.com/ow80bk5d/module" width="100%" height="500" frameborder="0" scrolling="auto" allowtransparency="true"></iframe>
 
 报名条件：建议欧服MMR 1700 以上选手参加
 
